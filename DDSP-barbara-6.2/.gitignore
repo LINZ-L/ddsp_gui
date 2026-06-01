@@ -6,6 +6,9 @@ env/
 # Ignore anon1 folder completely
 anon1/
 
+# Ignore pretrain folder
+pretrain/
+
 # Keep raw/ folder, but ignore all contents
 raw/*
 !raw/.gitkeep
