@@ -1,0 +1,16 @@
+__pycache__/
+venv/
+cache/
+env/
+
+# Ignore anon1 folder completely
+anon1/
+
+# Keep raw/ folder, but ignore all contents
+raw/*
+!raw/.gitkeep
+
+# Keep results/ folder, but ignore all contents
+results/*
+!results/.gitkeep
+
